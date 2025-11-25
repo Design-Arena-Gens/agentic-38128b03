@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0b101c;
+  --foreground: #f7f9fc;
+  --panel: #121826;
+  --panel-muted: #161f30;
+  --accent: #3b82f6;
+  --danger: #f87171;
+}
+
+body.light-mode {
+  --background: #f8fafc;
+  --foreground: #0f1a2a;
+  --panel: #ffffff;
+  --panel-muted: #e5e7eb;
+  --accent: #2563eb;
+}
+
+body.dark-mode {
+  --background: #0b101c;
+  --foreground: #f7f9fc;
+  --panel: #121826;
+  --panel-muted: #161f30;
+  --accent: #3b82f6;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.glass {
+  background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.06),
+      rgba(255, 255, 255, 0.02)
+    ),
+    rgba(10, 15, 25, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.45);
+  border-radius: 999px;
+}
